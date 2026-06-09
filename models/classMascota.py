@@ -12,3 +12,9 @@ class Mascota:
         print(f"La mascota {self.nombre} ha sido borrada.....")
         self.nombre = ""
         self.codigo = 0
+
+    def crearMascotas():
+        print("")
+        
+    def otraFuncion():
+        print("")
